@@ -1,0 +1,6 @@
+pygame>=2.1
+numpy>=1.21
+
+# Optional: enables the experimental GPU render backend (config.RENDER_BACKEND = "gpu").
+# The app runs fine without it on the numpy backend.
+# moderngl>=5.6
